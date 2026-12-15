@@ -6,11 +6,15 @@
 
 DrugX 可以搜索原研药与参比制剂，也可以按下表浏览。中国大陆目录可直接在 GitHub 查看；日本分类链接会打开相应的网页筛选结果。
 
+日本と中国大陸の医薬品を検索できる参考ディレクトリです。
+
+打开[网站首页](https://01ngvi-qingyi.github.io/DrugX/)时，浏览器首选语言为日语就进入日本版，其他语言默认进入中国大陆版。也可在右上角手动切换。
+
 ## 按用途查看
 
 | 中国大陆（1,408 条规格） | 日本（4,214 个品目） |
 | --- | --- |
-| [打开中文版网页（可搜索）](https://01ngvi-qingyi.github.io/DrugX/) | [打开日本版网页（可搜索）](https://01ngvi-qingyi.github.io/DrugX/japan.html) |
+| [打开中文版网页（可搜索）](https://01ngvi-qingyi.github.io/DrugX/?region=cn) | [打开日本版网页（可搜索）](https://01ngvi-qingyi.github.io/DrugX/japan.html) |
 | [心脏、血压、血脂与血栓](catalog/01.md) · 239 · [网页](https://01ngvi-qingyi.github.io/DrugX/?category=01) | [心脏、血压与血脂](https://01ngvi-qingyi.github.io/DrugX/japan.html?class=cardio) · 466 |
 | [糖尿病、激素与代谢](catalog/02.md) · 125 · [网页](https://01ngvi-qingyi.github.io/DrugX/?category=02) | [糖尿病、激素与代谢](https://01ngvi-qingyi.github.io/DrugX/japan.html?class=metabolic) · 665 |
 | [抗感染与驱虫](catalog/03.md) · 169 · [网页](https://01ngvi-qingyi.github.io/DrugX/?category=03) | [感染与寄生虫](https://01ngvi-qingyi.github.io/DrugX/japan.html?class=infection) · 354 |

@@ -6,11 +6,13 @@ DrugX は、日本の先発医薬品と中国大陸の先発医薬品・参比�
 
 本プロジェクトの開発には **DeepSeek Harness（DeepSeek-V4.1-Flash-1214）と Codex（GPT-6.3 Astra）** を使用しています。
 
+[トップページ](https://01ngvi-qingyi.github.io/DrugX/)は、ブラウザーの優先言語が日本語なら日本版、それ以外なら中国大陸版を表示します。右上から手動で切り替えられます。
+
 ## 薬効別に見る
 
 | 日本（4,214 品目） | 中国大陸（1,408 規格） |
 | --- | --- |
-| [日本の一覧を検索](https://01ngvi-qingyi.github.io/DrugX/japan.html) | [中国大陸の一覧を検索（中国語）](https://01ngvi-qingyi.github.io/DrugX/) |
+| [日本の一覧を検索](https://01ngvi-qingyi.github.io/DrugX/japan.html) | [中国大陸の一覧を検索（中国語）](https://01ngvi-qingyi.github.io/DrugX/?region=cn) |
 | [心臓・血圧・脂質](https://01ngvi-qingyi.github.io/DrugX/japan.html?class=cardio) · 466 | [心臓・血圧・脂質・血栓](catalog/01.md) · 239 · [ウェブ](https://01ngvi-qingyi.github.io/DrugX/?category=01) |
 | [糖尿病・ホルモン・代謝](https://01ngvi-qingyi.github.io/DrugX/japan.html?class=metabolic) · 665 | [糖尿病・ホルモン・代謝](catalog/02.md) · 125 · [ウェブ](https://01ngvi-qingyi.github.io/DrugX/?category=02) |
 | [感染症・寄生虫](https://01ngvi-qingyi.github.io/DrugX/japan.html?class=infection) · 354 | [感染症・寄生虫](catalog/03.md) · 169 · [ウェブ](https://01ngvi-qingyi.github.io/DrugX/?category=03) |

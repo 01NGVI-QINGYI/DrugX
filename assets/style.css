@@ -293,3 +293,23 @@ main{position:relative;z-index:1}
  .jp-edition .jp-heading .disclosure{grid-column:2;grid-row:3}
  .jp-details{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* Japan catalog: category pills are primary; drug form and sort stay secondary. */
+.jp-controls{flex-wrap:wrap;gap:.6rem 1rem}
+.jp-control{display:flex;gap:.45rem;align-items:center;max-width:100%}
+.jp-control label{flex:none}
+.jp-control select{min-width:0}
+.jp-tags{display:flex;gap:.22rem .4rem;align-items:center;flex-wrap:wrap;min-width:0}
+.jp-tags .jp-therapy{font-size:.77rem;color:var(--badge-ink);background:var(--badge-bg);border-radius:.43rem;padding:.15rem .43rem}
+.jp-tags .jp-route{padding:.04rem .12rem;background:none;color:var(--muted);font-size:.75rem}
+@media(min-width:851px){
+ .jp-edition .jp-columns,.jp-edition .jp-heading{grid-template-columns:minmax(0,1.7fr) minmax(8rem,1fr) minmax(0,.85fr) minmax(4.5rem,.54fr) minmax(6rem,.6fr)}
+}
+@media(max-width:850px){
+ .jp-heading .jp-tags{grid-column:1;grid-row:2;margin-left:2.3rem}
+ .jp-heading .jp-route{margin-left:0}
+}
+@media(max-width:540px){
+ .jp-heading .jp-tags{grid-column:1;grid-row:3;margin-left:1.88rem}
+ .jp-edition .jp-heading .disclosure{grid-row:3}
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="日本の薬価基準に収載された先発医薬品を、日本語名・英語一般名・薬価基準収載医薬品コードから検索できます。">
+<title>DrugX · 先発医薬品を探す</title>
+<link rel="stylesheet" href="assets/style.css?v=20261216-drugx2">
+</head>
+<body class="jp-edition">
+<div id="site-background" aria-hidden="true"></div><a class="skip" href="#catalog">医薬品一覧へ</a>
+<main>
+<nav class="region-switch" aria-label="医薬品一覧の地域"><a href="./" lang="zh-CN" hreflang="zh-CN">中国大陆</a><a href="japan.html" aria-current="page" lang="ja">日本</a></nav>
+<section class="intro" id="lookup">
+<div class="intro-title"><div class="title-lockup"><svg class="hero-logo" aria-hidden="true" viewBox="0 0 48 48" fill="none"><g transform="rotate(-45 24 24)" stroke="currentColor" stroke-width="3" stroke-linecap="round"><rect x="7" y="15" width="34" height="18" rx="9"/><path d="M24 15v18"/></g></svg><h1>先発医薬品を探す</h1></div></div>
+<p>日本の薬価基準に収載された先発医薬品を、販売名や成分名から探せます。</p>
+<form id="jp-search" class="search" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.4"/><path d="m15.2 15.2 5 5"/></svg><label for="q" class="sr">医薬品名またはコードで検索</label><input id="q" type="search" maxlength="160" placeholder="販売名・成分名（日本語／英語）・コード"><button class="clear" id="clear" type="button" hidden>クリア</button></form>
+</section>
+<section class="category" aria-label="医薬品の区分">
+<div id="pills" class="pills" role="group" aria-label="剤形区分"></div>
+</section>
+<section id="catalog" class="catalog" aria-labelledby="catalog-title">
+<div class="row-head"><h2 id="catalog-title">医薬品一覧</h2><div id="count" role="status" aria-live="polite">一覧を読み込んでいます…</div></div>
+<div class="jp-controls">
+<label for="jp-order">並び順</label><select id="jp-order"><option value="code">薬価基準収載コード順</option><option value="name">販売名順</option></select>
+</div>
+<div class="results">
+<div class="columns jp-columns" aria-hidden="true"><span>販売名・成分名</span><span>区分</span><span>製造販売元</span><span>薬価</span><span>規格・コード</span></div>
+<div id="items" aria-label="検索結果" aria-busy="true"><div class="catalog-loader" aria-hidden="true"><div class="loading-track"></div><div class="skeleton-row"><i></i><i></i><i></i><i></i></div><div class="skeleton-row"><i></i><i></i><i></i><i></i></div><div class="skeleton-row"><i></i><i></i><i></i><i></i></div></div></div>
+</div>
+<div class="pager" id="pager" hidden>
+<div class="pager-nav"><button id="prev" type="button">前へ</button><span id="page" aria-live="polite"></span><button id="next" type="button">次へ</button></div>
+<form id="page-jump" class="page-jump"><label for="jump-page">ページ</label><input id="jump-page" type="text" inputmode="numeric" maxlength="4" size="3" autocomplete="off" aria-describedby="jump-error"><button type="submit">移動</button></form>
+<span id="jump-error" class="jump-error" role="status"></span></div>
+</section>
+<footer class="site-footer" id="sources">
+<div class="footer-reference"><p>日本の保険診療で使われる薬価基準の収載情報です。服用や購入を勧めるものではありません。</p>
+<nav aria-label="データの出典と説明"><a href="https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html">厚生労働省 薬価基準</a><a href="https://www.pmda.go.jp/PmdaSearch/iyakuSearch/">PMDA 添付文書検索</a><a href="https://jpdb.nihs.go.jp/jan/">国立衛研 JAN 英名</a><a href="https://github.com/01NGVI-QINGYI/DrugX/blob/main/DATA.md#日本のデータ">データについて</a></nav></div>
+<div class="footer-meta"><span>薬価基準：2026年12月15日適用</span><span>·</span><a href="https://github.com/01NGVI-QINGYI/DrugX">GitHub ↗</a><button id="background-toggle" type="button" hidden>背景のアニメーションを停止</button></div>
+</footer>
+</main>
+<noscript>検索にはJavaScriptが必要です。<a href="https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html">厚生労働省の薬価基準収載品目リスト</a>をご覧ください。</noscript>
+<script type="module" src="assets/japan.js?v=20261216-jp1"></script><script type="module" src="assets/background.js?v=20261216-drugx2"></script>
+</body>
+</html>

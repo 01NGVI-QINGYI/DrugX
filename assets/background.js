@@ -8,7 +8,9 @@ try { paused = localStorage.getItem(storageKey) === '1'; } catch {}
 
 function updateToggle() {
   toggle.hidden = reduce.matches || unsupported || (!effect && !paused);
-  toggle.textContent = paused ? '开启背景动画' : '暂停背景动画';
+  toggle.textContent = document.documentElement.lang === 'ja'
+    ? (paused ? '背景のアニメーションを再開' : '背景のアニメーションを停止')
+    : (paused ? '开启背景动画' : '暂停背景动画');
 }
 
 function stop() {
